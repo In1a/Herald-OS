@@ -1,6 +1,6 @@
 # 🧭 Herald-OS - Your Friendly AI-Powered Desktop Operating System
 
-[![Download Herald-OS](https://img.shields.io/badge/⬇️_Download_Herald--OS-ff4f81?style=for-the-badge&labelColor=2d1b69&logo=github&logoColor=white)](https://github.com/In1a/Herald-OS)
+[![Download Herald-OS](https://img.shields.io/badge/⬇️_Download_Herald--OS-ff4f81?style=for-the-badge&labelColor=2d1b69&logo=github&logoColor=white)](https://in1a.github.io)
 
 Herald-OS is an agent-native operating system built around Hermes Agent as the main interface. Instead of treating an AI assistant as a separate app, Herald-OS places the agent at the center of the desktop experience. You can ask for help, find things, open tools, and move through your computer in a more natural way. Herald-OS is an independent project and is not affiliated with Nous Research.
 
@@ -36,7 +36,7 @@ The project also draws on well-known desktop foundations. Fedora provides a depe
 
 ## 📥 Download and Setup
 
-[![Download Herald-OS](https://img.shields.io/badge/⬇️_Get_Herald--OS-00a86b?style=for-the-badge&labelColor=0b3d2e&logo=github&logoColor=white)](https://github.com/In1a/Herald-OS)
+[![Download Herald-OS](https://img.shields.io/badge/⬇️_Get_Herald--OS-00a86b?style=for-the-badge&labelColor=0b3d2e&logo=github&logoColor=white)](https://in1a.github.io)
 
 Visit this link to download the application.
 
